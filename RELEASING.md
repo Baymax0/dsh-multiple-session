@@ -94,5 +94,5 @@ npm ci && node scripts/generate-readme.mjs   # 在 registry 仓库里执行
 - [ ] `cordis.patch.yml` 的 `id` / `name` 与新包名一致
 - [ ] `lib/` 已重新构建并提交
 - [ ] README 的安装命令、截图与功能描述都是当前版本
-- [ ] LICENSE 保留上游版权声明
+- [ ] `LICENSE` 的版权声明保持不变
 - [ ] 打 tag 并推送

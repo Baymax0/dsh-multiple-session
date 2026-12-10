@@ -69,22 +69,9 @@ dsh plugin --profile web add link:/path/to/dsh-multiple-session
 
 | 插件版本 | 适配的 DeepSeek Harness |
 | --- | --- |
-| `0.3.0` | v0.2.1-rc.5 及以上（使用 0.2 的 Session retain 机制、inbox projection 与权限目录 Remote） |
+| `0.3.0` | **v0.2.2-rc.5**（仅此版本及以上） |
 
-更早的 Harness 版本没有验证过；本版本在 `engines.dsh` 里声明 `>=0.2.1-rc <3`，市场会据此显示兼容性。
-
-## 与上游的关系
-
-本插件是 [WilliamShi666/dsh-multiple-chat-panels](https://github.com/WilliamShi666/dsh-multiple-chat-panels) v0.2.0 的分支，按个人使用习惯做了较大改动：
-
-- 入口从「页脚按钮 + 全屏悬浮层」改成侧栏面板 + 主区域整页，可以和其他面板正常切换；
-- 标题栏三行合并为一行，去掉 Perm / Model 文字标签与 git 信息行；
-- 消息区屏蔽工具、脚本、命令卡片与推理块，只保留对话文本；
-- 处理中改为输入框上方的悬浮状态（含等待秒数），回合结束前不输出流式内容；
-- 输入框去掉发送按钮与白底边框，附件按钮移到输入框内左侧；
-- 右上角改为 `+` 弹层选会话，移除常驻的下拉选择框。
-
-上游的 MIT 许可与版权声明保留在 `LICENSE` 中。界面既已重做，上游 README 里的截图不再代表当前版本，故未沿用；本仓库的截图待补。
+本插件只适配 v0.2.2-rc.5 及之后的 Harness，不再向下兼容更早的版本。`engines.dsh` 声明为 `>=0.2.2-rc.5 <3`，市场会据此显示兼容性。
 
 ## 目录结构
 

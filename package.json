@@ -21,8 +21,8 @@
   ],
   "license": "MIT",
   "author": {
-    "name": "WilliamShi666",
-    "url": "https://github.com/WilliamShi666"
+    "name": "Baymax0",
+    "url": "https://github.com/Baymax0"
   },
   "repository": {
     "type": "git",
@@ -37,33 +37,33 @@
   },
   "peerDependencies": {
     "@deepseek-ai/cordis": ">=4.0.5-rc <5",
-    "@deepseek-ai/dsh-api-remotes": ">=0.2.1-rc <3",
-    "@deepseek-ai/dsh-api-session-controller": ">=0.2.1-rc <3",
-    "@deepseek-ai/dsh-client-ui-conversation": ">=0.2.1-rc <3",
-    "@deepseek-ai/dsh-client-ui-layout": ">=0.2.1-rc <3",
-    "@deepseek-ai/dsh-client-ui-model-selection": ">=0.2.1-rc <3",
-    "@deepseek-ai/dsh-client-ui-primitives": ">=0.2.1-rc <3",
-    "@deepseek-ai/dsh-client-ui-sidebar": ">=0.2.1-rc <3",
-    "@deepseek-ai/dsh-client-ui-slots": ">=0.2.1-rc <3",
-    "@deepseek-ai/dsh-host-webserver": ">=0.2.1-rc <3",
-    "@deepseek-ai/dsh-permission-presets": ">=0.2.1-rc <3",
+    "@deepseek-ai/dsh-api-remotes": ">=0.2.2-rc.5 <3",
+    "@deepseek-ai/dsh-api-session-controller": ">=0.2.2-rc.5 <3",
+    "@deepseek-ai/dsh-client-ui-conversation": ">=0.2.2-rc.5 <3",
+    "@deepseek-ai/dsh-client-ui-layout": ">=0.2.2-rc.5 <3",
+    "@deepseek-ai/dsh-client-ui-model-selection": ">=0.2.2-rc.5 <3",
+    "@deepseek-ai/dsh-client-ui-primitives": ">=0.2.2-rc.5 <3",
+    "@deepseek-ai/dsh-client-ui-sidebar": ">=0.2.2-rc.5 <3",
+    "@deepseek-ai/dsh-client-ui-slots": ">=0.2.2-rc.5 <3",
+    "@deepseek-ai/dsh-host-webserver": ">=0.2.2-rc.5 <3",
+    "@deepseek-ai/dsh-permission-presets": ">=0.2.2-rc.5 <3",
     "react": "^18.2.0",
     "react-dom": "^18.2.0"
   },
   "devDependencies": {
     "@deepseek-ai/cordis": "4.0.5",
-    "@deepseek-ai/dsh-api-remotes": "0.2.1-rc.2",
-    "@deepseek-ai/dsh-api-session-controller": "0.2.1-rc.2",
-    "@deepseek-ai/dsh-client-store": "0.2.1-rc.2",
-    "@deepseek-ai/dsh-client-ui-conversation": "0.2.1-rc.2",
-    "@deepseek-ai/dsh-client-ui-layout": "0.2.1-rc.2",
-    "@deepseek-ai/dsh-client-ui-model-selection": "0.2.1-rc.2",
-    "@deepseek-ai/dsh-client-ui-primitives": "0.2.1-rc.2",
-    "@deepseek-ai/dsh-client-ui-renderer": "0.2.1-rc.2",
-    "@deepseek-ai/dsh-client-ui-sidebar": "0.2.1-rc.2",
-    "@deepseek-ai/dsh-client-ui-slots": "0.2.1-rc.2",
-    "@deepseek-ai/dsh-host-webserver": "0.2.1-rc.2",
-    "@deepseek-ai/dsh-permission-presets": "0.2.1-rc.2",
+    "@deepseek-ai/dsh-api-remotes": "0.2.2-rc.5",
+    "@deepseek-ai/dsh-api-session-controller": "0.2.2-rc.5",
+    "@deepseek-ai/dsh-client-store": "0.2.2-rc.5",
+    "@deepseek-ai/dsh-client-ui-conversation": "0.2.2-rc.5",
+    "@deepseek-ai/dsh-client-ui-layout": "0.2.2-rc.5",
+    "@deepseek-ai/dsh-client-ui-model-selection": "0.2.2-rc.5",
+    "@deepseek-ai/dsh-client-ui-primitives": "0.2.2-rc.5",
+    "@deepseek-ai/dsh-client-ui-renderer": "0.2.2-rc.5",
+    "@deepseek-ai/dsh-client-ui-sidebar": "0.2.2-rc.5",
+    "@deepseek-ai/dsh-client-ui-slots": "0.2.2-rc.5",
+    "@deepseek-ai/dsh-host-webserver": "0.2.2-rc.5",
+    "@deepseek-ai/dsh-permission-presets": "0.2.2-rc.5",
     "@types/node": "^24.13.3",
     "@types/react": "~18.3.1",
     "@types/react-dom": "~18.3.7",
@@ -107,13 +107,7 @@
       "platform": "web"
     }
   },
-  "contributors": [
-    {
-      "name": "Baymax0",
-      "url": "https://github.com/Baymax0"
-    }
-  ],
   "engines": {
-    "dsh": ">=0.2.1-rc <3"
+    "dsh": ">=0.2.2-rc.5 <3"
   }
 }
