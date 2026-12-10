@@ -6,7 +6,7 @@ Pin several sessions into one grid inside DeepSeek Harness — each pane keeps i
 permission preset and model picker, so you can watch and steer several agents at once without
 juggling windows.
 
-![多窗口控制台：三个会话并排，各自独立输入](https://raw.githubusercontent.com/Baymax0/dsh-multiple-session/main/demo.png)
+![多窗口控制台：三个会话并排，各自独立输入](demo.png)
 
 ## 它解决什么
 
