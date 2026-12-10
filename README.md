@@ -6,6 +6,8 @@ Pin several sessions into one grid inside DeepSeek Harness — each pane keeps i
 permission preset and model picker, so you can watch and steer several agents at once without
 juggling windows.
 
+![多窗口控制台：三个会话并排，各自独立输入](https://raw.githubusercontent.com/Baymax0/dsh-multiple-session/main/demo.png)
+
 ## 它解决什么
 
 终端里的 Agent（例如 Claude Code）有一种「上帝视角」：多个对话同时在眼前，想在哪个里说话就在哪个里说话。桌面端和网页端的 Harness 通常做不到——要么一次只有一个对话，要么开一堆窗口然后丢失上下文。
