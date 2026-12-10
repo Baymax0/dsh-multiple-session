@@ -1,10 +1,18 @@
+<div align="center">
+
 # dsh-multiple-session
 
-把多个会话并排钉在同一块网格里，每个窗口独立输入、独立切权限与模型。
+**把多个会话并排钉在同一块网格里，每个窗口独立输入、独立切权限与模型**
 
 Pin several sessions into one grid inside DeepSeek Harness — each pane keeps its own composer,
 permission preset and model picker, so you can watch and steer several agents at once without
 juggling windows.
+
+[![DSH Web plugin](https://img.shields.io/badge/DSH-Web%20plugin-0f766e.svg)](https://github.com/Baymax0/dsh-multiple-session)
+[![DSH >=0.2.2-rc.5 <3](https://img.shields.io/badge/DSH-%3E%3D0.2.2--rc.5%20%3C3-2563eb.svg)](#兼容性)
+[![license](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
+</div>
 
 ![多窗口控制台：三个会话并排，各自独立输入](demo.png)
 
