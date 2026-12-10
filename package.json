@@ -1,0 +1,119 @@
+{
+  "name": "dsh-multiple-session",
+  "version": "0.3.0",
+  "description": "Multi-session workbench for DeepSeek Harness: pin several agent sessions into one grid, each pane with its own composer, permission preset and model picker. · 把多个会话并排放在同一块网格里，每个窗口独立输入、独立切权限与模型。",
+  "type": "module",
+  "main": "./lib/index.js",
+  "types": "./lib/types/index.d.ts",
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "multi-session",
+    "multi-pane",
+    "grid",
+    "chat"
+  ],
+  "license": "MIT",
+  "author": {
+    "name": "WilliamShi666",
+    "url": "https://github.com/WilliamShi666"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Baymax0/dsh-multiple-session.git"
+  },
+  "homepage": "https://github.com/Baymax0/dsh-multiple-session#readme",
+  "bugs": {
+    "url": "https://github.com/Baymax0/dsh-multiple-session/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": ">=4.0.5-rc <5",
+    "@deepseek-ai/dsh-api-remotes": ">=0.2.1-rc <3",
+    "@deepseek-ai/dsh-api-session-controller": ">=0.2.1-rc <3",
+    "@deepseek-ai/dsh-client-ui-conversation": ">=0.2.1-rc <3",
+    "@deepseek-ai/dsh-client-ui-layout": ">=0.2.1-rc <3",
+    "@deepseek-ai/dsh-client-ui-model-selection": ">=0.2.1-rc <3",
+    "@deepseek-ai/dsh-client-ui-primitives": ">=0.2.1-rc <3",
+    "@deepseek-ai/dsh-client-ui-sidebar": ">=0.2.1-rc <3",
+    "@deepseek-ai/dsh-client-ui-slots": ">=0.2.1-rc <3",
+    "@deepseek-ai/dsh-host-webserver": ">=0.2.1-rc <3",
+    "@deepseek-ai/dsh-permission-presets": ">=0.2.1-rc <3",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "@deepseek-ai/cordis": "4.0.5",
+    "@deepseek-ai/dsh-api-remotes": "0.2.1-rc.2",
+    "@deepseek-ai/dsh-api-session-controller": "0.2.1-rc.2",
+    "@deepseek-ai/dsh-client-store": "0.2.1-rc.2",
+    "@deepseek-ai/dsh-client-ui-conversation": "0.2.1-rc.2",
+    "@deepseek-ai/dsh-client-ui-layout": "0.2.1-rc.2",
+    "@deepseek-ai/dsh-client-ui-model-selection": "0.2.1-rc.2",
+    "@deepseek-ai/dsh-client-ui-primitives": "0.2.1-rc.2",
+    "@deepseek-ai/dsh-client-ui-renderer": "0.2.1-rc.2",
+    "@deepseek-ai/dsh-client-ui-sidebar": "0.2.1-rc.2",
+    "@deepseek-ai/dsh-client-ui-slots": "0.2.1-rc.2",
+    "@deepseek-ai/dsh-host-webserver": "0.2.1-rc.2",
+    "@deepseek-ai/dsh-permission-presets": "0.2.1-rc.2",
+    "@types/node": "^24.13.3",
+    "@types/react": "~18.3.1",
+    "@types/react-dom": "~18.3.7",
+    "jsdom": "^29.1.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "tsdown": "^0.22.14",
+    "typescript": "^5.9.0",
+    "vitest": "^4.1.8"
+  },
+  "scripts": {
+    "build": "bash scripts/build.sh",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "build:client": "tsdown",
+    "test": "vitest run --environment jsdom"
+  },
+  "exports": {
+    ".": {
+      "types": "./lib/types/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./client": {
+      "default": "./lib/client.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "inject": [
+        "@deepseek-ai/dsh-api-remotes",
+        "@deepseek-ai/dsh-api-session-controller",
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-model-selection",
+        "@deepseek-ai/dsh-client-ui-sidebar",
+        "@deepseek-ai/dsh-client-ui-slots",
+        "@deepseek-ai/dsh-client-ui-primitives"
+      ],
+      "platform": "web"
+    }
+  },
+  "contributors": [
+    {
+      "name": "Baymax0",
+      "url": "https://github.com/Baymax0"
+    }
+  ],
+  "engines": {
+    "dsh": ">=0.2.1-rc <3"
+  }
+}
